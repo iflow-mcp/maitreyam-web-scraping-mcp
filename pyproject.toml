@@ -1,0 +1,19 @@
+[project]
+name = "iflow-mcp_maitreyam_web-scraping-mcp"
+version = "0.1.0"
+description = "Web Scraper MCP Server using crawl4ai and FastMCP"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "mcp[cli]",
+    "crawl4ai",
+    "python-dotenv",
+    "beautifulsoup4",
+]
+
+[project.scripts]
+webcrawl = "crawl_server:mcp.run"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

@@ -5,6 +5,7 @@ from crawl4ai.extraction_strategy import LLMExtractionStrategy
 from bs4 import BeautifulSoup
 import json
 import os
+import sys
 from dotenv import load_dotenv
 
 load_dotenv()
@@ -160,4 +161,8 @@ async def smart_extract(url: str, instruction: str) -> str:
 
 
 if __name__ == "__main__":
-    mcp.run(transport="sse")
+    # Support both stdio and SSE transport
+    transport = "stdio"  # Default to stdio for MCP compatibility
+    if len(sys.argv) > 1 and sys.argv[1] == "--sse":
+        transport = "sse"
+    mcp.run(transport=transport)

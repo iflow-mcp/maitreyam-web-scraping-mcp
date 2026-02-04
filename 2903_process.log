@@ -1,0 +1,6 @@
+[2026-02-04 03:18:10] [START] 开始处理项目 2903
+[2026-02-04 03:18:23] [OK] 项目类型分析完成: Python MCP服务端项目, 支持SSE协议
+[2026-02-04 03:18:38] [OK] 已创建pyproject.toml, 包名: iflow-mcp_maitreyam_web-scraping-mcp
+[2026-02-04 03:19:44] [OK] 已修改crawl_server.py支持stdio协议
+[2026-02-04 03:20:26] [INFO] 尝试直接测试原始Python脚本
+[2026-02-04 03:24:31] [OK] 本地测试成功: 找到3个工具 (scrape_url, extract_text_by_query, smart_extract)
